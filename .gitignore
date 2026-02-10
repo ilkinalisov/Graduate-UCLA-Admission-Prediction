@@ -1,0 +1,34 @@
+# ----------------------------------------
+# 1. Environment & Python Files
+# ----------------------------------------
+venv/
+env/
+__pycache__/
+*.pyc
+
+# ----------------------------------------
+# 2. Data & Generated Output
+# ----------------------------------------
+
+# Ignore all processed/generated data, only keep the raw source CSV
+data/processed_data.csv
+
+# Ignore all generated plots, images, and analysis results
+src/exploration/*.png
+src/exploration/*.csv
+
+# Ignore evaluation results (this is generated output)
+src/models/model_evaluation_results.csv
+
+# ----------------------------------------
+# 3. Scratchpad/Temporary Files
+# ----------------------------------------
+# If you create a 'scratch' folder for disposable code:
+scratch/
+src/exploration/scribble.py # You may want to delete this file entirely instead
+
+# ----------------------------------------
+# 4. OS/IDE Files (Commonly Ignored)
+# ----------------------------------------
+.DS_Store # macOS specific
+*~        # Temporary editor files
